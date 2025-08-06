@@ -2,7 +2,8 @@
 - 👀 I’m junior full stack devoloper 
 - 🌱 I’m currently in uncommon.org Bootcamp 
 
-- 📫 How to reach me email me on makomborerichidzviva@gmail.com or +263781146463
+- 📫 How to reach me email me on makomborerichidzviva@gmail.com or +263776604221
+- 
 - .
 - ⚡ Fun fact: no jokes 
 
