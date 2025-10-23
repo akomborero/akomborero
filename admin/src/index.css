@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 24 10% 10%;
+    /* Brown primary - remove blue entirely */
+    --primary: 24 35% 40%;
+    --primary-foreground: 30 40% 98%;
+
+    --secondary: 24 15% 92%;
+    --secondary-foreground: 24 30% 20%;
+
+    --muted: 24 15% 95%;
+    --muted-foreground: 24 5% 46%;
+
+    --accent: 24 20% 90%;
+    --accent-foreground: 24 30% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 24 14% 88%;
+    --input: 24 14% 88%;
+    --ring: 24 35% 40%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 10%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 24 10% 7%;
+    --foreground: 30 40% 98%;
+    --primary: 24 35% 45%;
+    --primary-foreground: 24 10% 10%;
+    --secondary: 24 10% 15%;
+    --secondary-foreground: 30 40% 98%;
+    --muted: 24 10% 12%;
+    --muted-foreground: 24 5% 70%;
+    --accent: 24 10% 18%;
+    --accent-foreground: 30 40% 98%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 24 10% 18%;
+    --input: 24 10% 18%;
+    --ring: 24 35% 45%;
+    --card: 24 10% 10%;
+    --card-foreground: 30 40% 98%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-10 px-4 py-2 bg-primary text-primary-foreground hover:opacity-95 shadow-sm;
+  }
+  .card {
+    @apply bg-card text-card-foreground rounded-xl border shadow-sm;
+  }
+}
