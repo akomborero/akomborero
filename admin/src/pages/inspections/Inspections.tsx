@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { cancelInspection, fetchInspections, rescheduleInspection } from './api'
 import { Button } from '../../components/ui/button'
-import { Input } from '../../components/ui/input'
 
 export default function Inspections() {
   const [inspections, setInspections] = useState<any[]>([])
